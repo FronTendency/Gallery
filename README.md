@@ -4,7 +4,7 @@ Update! V3.0
 ---
 
 ## 📺 Demo
-![Project Demo](compressGIF.mp4)
+![Project Demo](compressGIF.gif)
 
 
 
